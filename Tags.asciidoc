@@ -1,0 +1,13 @@
+### What are tags and how do you use them?
+ 
+Tags are simple words inside <> that allow users to insert useful things.
+
+When creating a message simply type the desired tag inside <  > in capital letters.
+
+## Tags
+* <CLOCK> Shows the current date-time.
+* <CLOCKSECONDS> Shows date-time with live seconds. (Small error that seconds stop when animation begins. So choose animation accordingly.)
+* <COUNTDOWN> Shows a live countdown to the time chosen by the user.
+* <TIMER> Shows a live timer set and started by the user.
+* <LINE> Adds a blank line.
+
