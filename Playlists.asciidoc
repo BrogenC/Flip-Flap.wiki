@@ -1,0 +1,6 @@
+### Playlists
+ 
+Playlists are a collection of slides that repeat.
+
+Users can save, update, create, and delete playlists.
+
